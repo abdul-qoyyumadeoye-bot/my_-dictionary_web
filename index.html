@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Digital Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Green corner blobs -->
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <main class="app" aria-label="Digital Translator">
+    <header class="titlebar">
+      <div class="logo">G</div>
+      <h1>Digital Translator</h1>
+    </header>
+
+    <section class="panel">
+      <textarea id="inputBox" placeholder="Type one or more terms. Separate with new lines." spellcheck="false"></textarea>
+
+      <button id="translateBtn" type="button" disabled>
+        Simplify Terms:
+      </button>
+
+      <textarea id="outputBox" readonly spellcheck="false" placeholder="Loading dictionary..."></textarea>
+
+      <p class="hint">
+        Tip: Put each term on a new line (best for multi-word terms).
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

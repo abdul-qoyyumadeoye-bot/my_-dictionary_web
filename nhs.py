@@ -1,0 +1,28 @@
+# this is a dictionary of NHS services and their corresponding meanings
+nhs_services = {
+    "GP": "General Practitioner",
+    "A&E": "Accident and Emergency",
+    "Maternity": "Maternity Services",
+    "Pharmacy": "Pharmaceutical Services",
+    "Dentistry": "Dental Services",
+    "Optometry": "Eye Care Services",
+    "Physiotherapy": "Physical Therapy Services",
+    "Mental Health": "Mental Health Services",
+    "Community Care": "Community Health Services",
+    "cardiology": "Heart and Circulatory Services",
+    "Pediatrics": "Child Health Services",
+    "Oncology": "Cancer Services",
+    "Radiology": "Imaging Services",
+    "Surgery": "Surgical Services",
+    "Rehabilitation": "Rehabilitation Services",
+    "Emergency Dental": "Emergency Dental Services",
+    "Sexual Health": "Sexual Health Services",
+    "Vaccination": "Immunization Services",
+    "Walk-in Centre": "Walk-in Health Services",
+    "Telehealth": "Remote Health Services",
+    "Phlebotomy": "Blood Collection Services",
+    "Dietitian": "Nutritional Services",
+    "audiology": "Hearing Services",
+    "acupuncture": "Acupuncture Services",
+    
+}
